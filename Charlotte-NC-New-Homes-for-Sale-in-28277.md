@@ -1,0 +1,1 @@
+[charlotte nc new homes in 28277](http://www.homesbycross.idxco.com/i/9526/charlottenewhomes28277) Find Charlotte new homes for sale featuring new construction & real estate for sale in Charlotte NC 28277. New homes sales include builder’s spec homes listed in the MLS.
