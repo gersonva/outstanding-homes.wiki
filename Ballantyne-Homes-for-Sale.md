@@ -1,0 +1,1 @@
+[ballantyne  homes for sale](http://www.homesbycross.com/ballantyne_homes_for_sale.htm) are available in all sorts and sizes, with or without a golf course attached.  The area has been a sought after locale since its inception. It's loaded with swimming pool and tennis communities as well as some of Charlotte best schools.
