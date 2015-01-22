@@ -1,0 +1,1 @@
+View all Ballantyne Country Club homes for sale in Charlotte NC 28277 including golf course homes listed for sale in Ballantyne Country Club. [Best Listing Agents in Ballantyne](http://www.homesbycross.idxco.com/i/9526/ballantynecountryclubhomes)
