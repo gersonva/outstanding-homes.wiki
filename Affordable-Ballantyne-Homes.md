@@ -1,0 +1,1 @@
+View affordable Ballantyne homes for sale here, priced at or less than $250,000. The Ballantyne homes listed below are located in Charlotte, NC 28277. [Affordable homes near ardrey](http://www.homesbycross.idxco.com/i/9526/affordableballantynehomes)
