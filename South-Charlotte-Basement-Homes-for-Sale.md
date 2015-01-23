@@ -1,0 +1,1 @@
+[charlotte basement houses for sale](http://www.homesbycross.idxco.com/i/9526/Charlotte_Basement_Homes) View all two story basement homes for sale in south Charlotte NC including new homes, foreclosures and golf course property listings.
