@@ -1,0 +1,1 @@
+h[homes for sale in the ardrey kell high school district](http://www.homesbycross.idxco.com/i/9526/Homes_for_Sale_in_Ardrey_HS_district) Find Ardrey Kell High School homes for sale listed in Charlotte, NC. Ardrey Kell High School is a top rated school located in Mecklenburg County, NC 28277.
