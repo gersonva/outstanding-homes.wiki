@@ -1,0 +1,2 @@
+Charlotte homes for sale on the golf course including foreclosures, new homes and single family properties for sale on golf course lots and country clubs.
+[Golf Course Homes in Charlotte](http://www.homesbycross.idxco.com/i/9526/Charlotte_Golf_Course_Homes_for_Sale)
