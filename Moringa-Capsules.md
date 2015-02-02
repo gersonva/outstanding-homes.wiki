@@ -1,0 +1,1 @@
+[120 Moringa Capsules. Also known as the Moringa Veggie Caps, these powerful capsules contain 630 mg of the Moringa active ingredient.](http://www.elkingmoringa.com/collections/capsules/products/moringa-capsulas)
