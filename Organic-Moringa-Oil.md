@@ -1,0 +1,1 @@
+[Moringa Oleifera Oil helps to improve human health and beauty. The El King Organic Moringa oil cleanses and nourishes your blood keeping all the impurities away.](http://www.elkingmoringa.com/collections/oils)
