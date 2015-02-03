@@ -1,0 +1,1 @@
+[http://www.homesbycross.idxco.com/i/9526/Ballantyne_Homes_for_Sale_28277](Ballantyne Homes for Sale) featuring new Ballantyne real estate listings posted for sale from the MLS. Ballantyne home sales are located in south Charlotte NC 28277.
