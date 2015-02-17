@@ -1,0 +1,1 @@
+[Gear up!  ECBB is your fully stocked store offering FREE SHIPPING on orders over $125 on Surfing Dvd's from eastcoast bodyboarding.](http://www.eastcoastbodyboarding.com/shop/surf-store/surfing-dvd-s.html)
