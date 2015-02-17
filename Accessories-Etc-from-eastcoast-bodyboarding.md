@@ -1,0 +1,1 @@
+[Gear up!  ECBB is your fully stocked store offering FREE SHIPPING on orders over $125 on Accessories Etc from eastcoast bodyboarding.](http://www.eastcoastbodyboarding.com/shop/skate-store/accessories-etc.html)
