@@ -1,0 +1,1 @@
+[Gear up!  ECBB is your fully stocked store offering FREE SHIPPING on orders over $125 on Skate DVD's from eastcoast bodyboarding.](http://www.eastcoastbodyboarding.com/shop/skate-store/skate-dvd-s.htmre/skate-dvd-s.html)
