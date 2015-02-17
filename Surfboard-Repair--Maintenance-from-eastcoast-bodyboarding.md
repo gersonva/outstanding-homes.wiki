@@ -1,0 +1,1 @@
+[Gear up!  ECBB is your fully stocked store offering FREE SHIPPING on orders over $125 on Surfboard Repair/ Maintenance from eastcoast bodyboarding.](http://www.eastcoastbodyboarding.com/shop/surf-store/surfboard-repair-maintenance.html)
